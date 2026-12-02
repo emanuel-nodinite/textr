@@ -32,6 +32,8 @@ namespace StringTransforms.Services
             => new SortTransform();
         public ITransform CreateSortJsonTransform()
             => new SortJsonTransform();
+        public ITransform CreateJsonLogRenderTransform()
+            => new JsonLogRenderTransform();
         public ITransform CreateTruncateTransform(bool fromStart, bool ignoreCase, string truncate)
             => new TruncateTransform()
             {

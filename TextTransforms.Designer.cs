@@ -60,6 +60,7 @@
             this.btnToBase64 = new System.Windows.Forms.Button();
             this.btnGremlin = new System.Windows.Forms.Button();
             this.btnSortJson = new System.Windows.Forms.Button();
+            this.btnRenderJsonLog = new System.Windows.Forms.Button();
             this.chkXmlCasing = new System.Windows.Forms.CheckBox();
             this.btnXmlToJson = new System.Windows.Forms.Button();
             this.btnJsonToXml = new System.Windows.Forms.Button();
@@ -295,7 +296,7 @@
             // 
             // btnBatchEdit
             // 
-            this.btnBatchEdit.Location = new System.Drawing.Point(214, 390);
+            this.btnBatchEdit.Location = new System.Drawing.Point(214, 350);
             this.btnBatchEdit.Margin = new System.Windows.Forms.Padding(2);
             this.btnBatchEdit.Name = "btnBatchEdit";
             this.btnBatchEdit.Size = new System.Drawing.Size(138, 65);
@@ -403,6 +404,7 @@
             this.pnlActionButtons.Controls.Add(this.btnToBase64);
             this.pnlActionButtons.Controls.Add(this.btnGremlin);
             this.pnlActionButtons.Controls.Add(this.btnSortJson);
+            this.pnlActionButtons.Controls.Add(this.btnRenderJsonLog);
             this.pnlActionButtons.Controls.Add(this.chkXmlCasing);
             this.pnlActionButtons.Controls.Add(this.btnXmlToJson);
             this.pnlActionButtons.Controls.Add(this.btnJsonToXml);
@@ -463,6 +465,17 @@
             this.btnSortJson.Text = "sort json";
             this.btnSortJson.UseVisualStyleBackColor = true;
             this.btnSortJson.Click += new System.EventHandler(this.btnSortJson_Click);
+            // 
+            // btnRenderJsonLog
+            // 
+            this.btnRenderJsonLog.Location = new System.Drawing.Point(152, 421);
+            this.btnRenderJsonLog.Margin = new System.Windows.Forms.Padding(4);
+            this.btnRenderJsonLog.Name = "btnRenderJsonLog";
+            this.btnRenderJsonLog.Size = new System.Drawing.Size(130, 36);
+            this.btnRenderJsonLog.TabIndex = 37;
+            this.btnRenderJsonLog.Text = "render json log";
+            this.btnRenderJsonLog.UseVisualStyleBackColor = true;
+            this.btnRenderJsonLog.Click += new System.EventHandler(this.btnRenderJsonLog_Click);
             // 
             // btnGremlin
             // 
@@ -884,6 +897,7 @@
         private System.Windows.Forms.Button btnFromBase64;
         private System.Windows.Forms.Button btnSort;
         private System.Windows.Forms.Button btnSortJson;
+        private System.Windows.Forms.Button btnRenderJsonLog;
     }
 }
 

@@ -14,6 +14,7 @@
         ITransform CreateRemoveNewLineTransform();
         ITransform CreateSortTransform();
         ITransform CreateSortJsonTransform();
+        ITransform CreateJsonLogRenderTransform();
         ITransform CreateTruncateTransform(bool fromStart, bool ignoreCase, string truncate);
         ITransform CreateUrlToParamsTransform();
         ITransform CreateParamsToUrlTransform();
